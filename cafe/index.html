@@ -42,12 +42,29 @@
   /* ---------- Hồ sơ ---------- */
   .profile{text-align:center;padding:14px 8px 6px;}
   .avatar{
+    position:relative;
     width:128px;height:128px;margin:0 auto 18px;
     border-radius:50%;
     padding:4px;
     background:linear-gradient(145deg,var(--gold-2),var(--gold-deep));
     box-shadow:0 14px 34px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.05) inset;
+    display:block;
+    text-decoration:none;
+    transition:transform .2s ease;
   }
+  .avatar:hover{transform:scale(1.04);}
+  /* Tick xanh xác minh kiểu Facebook */
+  .verified-badge{
+    position:absolute;
+    right:6px;bottom:6px;
+    width:34px;height:34px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.4);
+    z-index:2;
+  }
+  .verified-badge svg{width:30px;height:30px;display:block;}
   .avatar-inner{
     width:100%;height:100%;border-radius:50%;
     overflow:hidden;background:var(--surface-2);
@@ -215,12 +232,21 @@
   <!-- ============ HỒ SƠ ============ -->
   <header class="profile">
 
-    <!-- Ảnh chân dung: file logo.jpg đặt cùng thư mục với index.html -->
-    <div class="avatar">
+    <!-- Ảnh chân dung: file logo.jpg đặt cùng thư mục với index.html.
+         Bấm vào ảnh sẽ mở trang Facebook. Có tick xanh xác minh kiểu Facebook. -->
+    <a class="avatar" href="https://www.facebook.com/Man0905113922/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Trang Facebook của Nguyễn Văn Mẫn (đã xác minh)">
       <div class="avatar-inner">
         <img src="logo.jpg" alt="Nguyễn Văn Mẫn">
       </div>
-    </div>
+      <span class="verified-badge" title="Đã xác minh">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill="#1877F2" d="M12 1.6c.86 0 1.66.43 2.13 1.14l.6.9.99-.45a2.55 2.55 0 0 1 3.34 1.4l.4.99 1.05.19a2.55 2.55 0 0 1 2.06 2.97l-.18 1.05.84.66a2.55 2.55 0 0 1 .48 3.6l-.66.84.45.99a2.55 2.55 0 0 1-1.4 3.34l-.99.4-.19 1.05a2.55 2.55 0 0 1-2.97 2.06l-1.05-.18-.66.84a2.55 2.55 0 0 1-3.6.48l-.84-.66-.99.45a2.55 2.55 0 0 1-3.34-1.4l-.4-.99-1.05-.19a2.55 2.55 0 0 1-2.06-2.97l.18-1.05-.84-.66a2.55 2.55 0 0 1-.48-3.6l.66-.84-.45-.99a2.55 2.55 0 0 1 1.4-3.34l.99-.4.19-1.05A2.55 2.55 0 0 1 7.79 3.19l1.05.18.66-.84A2.55 2.55 0 0 1 12 1.6Z"/>
+          <path fill="#fff" d="M10.6 14.62 8.5 12.5a.9.9 0 1 0-1.27 1.27l2.74 2.74c.35.35.92.35 1.27 0l5.53-5.53a.9.9 0 1 0-1.27-1.27l-4.9 4.9Z"/>
+        </svg>
+      </span>
+    </a>
 
     <h1 class="name">Nguyễn Văn Mẫn</h1>
     <p class="role">Chuyên gia tư vấn &amp; hỗ trợ sản phẩm, dịch vụ Apple</p>
