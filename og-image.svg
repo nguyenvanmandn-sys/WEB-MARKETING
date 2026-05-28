@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1A"/>
+      <stop offset="50%" stop-color="#121212"/>
+      <stop offset="100%" stop-color="#1F1F1F"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="25%" cy="50%">
+      <stop offset="0%" stop-color="rgba(212,175,55,0.30)"/>
+      <stop offset="50%" stop-color="rgba(212,175,55,0.10)"/>
+      <stop offset="100%" stop-color="rgba(18,18,18,0)"/>
+    </radialGradient>
+    <radialGradient id="portraitGlow" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="rgba(212,175,55,0.28)"/>
+      <stop offset="50%" stop-color="rgba(212,175,55,0.10)"/>
+      <stop offset="100%" stop-color="rgba(18,18,18,0)"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EFD888"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#A88829"/>
+    </linearGradient>
+    <linearGradient id="goldMetalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFD888"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#A88829"/>
+      <stop offset="100%" stop-color="#6B5519"/>
+    </linearGradient>
+    <linearGradient id="creamText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8F8F6"/>
+      <stop offset="100%" stop-color="#C9C9C5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgDark)"/>
+
+  <!-- Gold ambient glow left -->
+  <ellipse cx="200" cy="350" rx="350" ry="380" fill="url(#goldGlow)"/>
+
+  <!-- Light beam diagonals (gold) -->
+  <line x1="200" y1="-50" x2="350" y2="680" stroke="rgba(212,175,55,0.5)" stroke-width="1.5"/>
+  <line x1="850" y1="-50" x2="1000" y2="680" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+  <line x1="1100" y1="-50" x2="1250" y2="680" stroke="rgba(212,175,55,0.18)" stroke-width="1"/>
+
+  <!-- Top + bottom accent lines (gold) -->
+  <line x1="80" y1="80" x2="220" y2="80" stroke="#D4AF37" stroke-width="1.5"/>
+  <line x1="80" y1="550" x2="180" y2="550" stroke="#D4AF37" stroke-width="1"/>
+
+  <!-- Right portrait area glow -->
+  <ellipse cx="900" cy="350" rx="280" ry="320" fill="url(#portraitGlow)"/>
+
+  <!-- PORTRAIT (image of Man, right side) -->
+  <image x="700" y="60" width="500" height="600" href="hero-man.png" preserveAspectRatio="xMidYMax meet"/>
+
+  <!-- Subtle vertical line separator (gold) -->
+  <line x1="680" y1="80" x2="680" y2="550" stroke="rgba(212,175,55,0.25)" stroke-width="1"/>
+
+  <!-- Sparkle particles gold -->
+  <circle cx="120" cy="200" r="2" fill="#EFD888" opacity="0.8"/>
+  <circle cx="450" cy="120" r="1.5" fill="#D4AF37" opacity="0.7"/>
+  <circle cx="180" cy="480" r="2" fill="#EFD888" opacity="0.6"/>
+  <circle cx="540" cy="540" r="1.5" fill="#D4AF37" opacity="0.6"/>
+  <circle cx="380" cy="280" r="1" fill="#EFD888" opacity="0.5"/>
+
+  <!-- TEXT LEFT SIDE -->
+  <!-- Eyebrow -->
+  <g transform="translate(80 130)">
+    <line x1="0" y1="-6" x2="40" y2="-6" stroke="#D4AF37" stroke-width="1.5"/>
+    <text x="55" y="0" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#D4AF37">CHUYÊN GIA APPLE · ĐÀ NẴNG</text>
+  </g>
+
+  <!-- Main Name (Big) -->
+  <text x="80" y="230" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="76" font-weight="700" letter-spacing="-3" fill="url(#creamText)">NGUYỄN VĂN</text>
+  <text x="80" y="320" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="108" font-weight="800" letter-spacing="-4" fill="url(#goldMetalGrad)">MẪN</text>
+
+  <!-- Tagline -->
+  <text x="80" y="395" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="400" fill="#F8F8F6">20 năm cùng Apple. Tử tế trong</text>
+  <text x="80" y="425" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="400" fill="#F8F8F6">từng cuộc tư vấn. Minh bạch trong</text>
+  <text x="80" y="455" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="22" font-weight="400" fill="#F8F8F6">từng giao dịch.</text>
+
+  <!-- Pillar bullets -->
+  <g transform="translate(80 510)" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif">
+    <text font-size="14" font-weight="700" letter-spacing="2" fill="#D4AF37">BÁN APPLE</text>
+    <text y="20" font-size="11" letter-spacing="1.5" fill="#F8F8F6" opacity="0.7">CHÍNH HÃNG</text>
+
+    <text x="180" font-size="14" font-weight="700" letter-spacing="2" fill="#D4AF37">SỬA APPLE</text>
+    <text x="180" y="20" font-size="11" letter-spacing="1.5" fill="#F8F8F6" opacity="0.7">LẤY NGAY 30 PHÚT</text>
+
+    <text x="360" font-size="14" font-weight="700" letter-spacing="2" fill="#D4AF37">TƯ VẤN</text>
+    <text x="360" y="20" font-size="11" letter-spacing="1.5" fill="#F8F8F6" opacity="0.7">MIỄN PHÍ 1-1</text>
+  </g>
+
+  <!-- URL bottom -->
+  <g transform="translate(80 595)">
+    <text font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#D4AF37">nguyenvanman.com</text>
+  </g>
+
+  <!-- Top right corner: small logo "M" gold -->
+  <g transform="translate(1100 80)">
+    <circle cx="0" cy="0" r="30" fill="#121212" stroke="url(#goldMetalGrad)" stroke-width="2"/>
+    <text x="0" y="10" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="28" font-weight="800" fill="url(#goldText)">M</text>
+  </g>
+</svg>
